@@ -92,6 +92,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Aclid Openapi Overlay](https://apis.io/overlays/aclid/aclid-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aclid API Rules](https://apis.io/rules/aclid/aclid-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -127,18 +133,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 42.1** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 41.6 |
-| Contract governance | 4.5 |
-| Operational transparency | 21.1 |
+| Discoverability | 76.8 |
+| Contract quality | 46.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 42.3 |
-| Access clarity | 27.6 |
+| Access clarity | 31.9 |
 
-**Agent readiness 35.1** — agent-ready
+**Agent readiness 32.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,6 +167,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 24.2** — Health
 
